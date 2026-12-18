@@ -1,9 +1,0 @@
-{
-  "name": "ismailov-oxide-server",
-  "version": "2.0.0",
-  "private": true,
-  "description": "WebSocket multiplayer server for ISMAILOV OXIDE",
-  "scripts": { "start": "node server.js", "test": "node test/multiplayer.test.js" },
-  "engines": { "node": ">=18" },
-  "dependencies": { "ws": "^8.18.0" }
-}
